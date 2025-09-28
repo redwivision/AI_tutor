@@ -1,0 +1,286 @@
+[
+  {
+    "term": "Absolute location",
+    "definition": "A geographical extent expressed in terms of latitudes and longitudes."
+  },
+  {
+    "term": "Actual area - area of the inscribing circle (A/A’)",
+    "definition": "A theoretical indicator of compactness that considers the ratio of the area of the country to the area of the smallest inscribing circle."
+  },
+  {
+    "term": "Akobo (Gambella)",
+    "definition": "An extreme point of Ethiopia in the west."
+  },
+  {
+    "term": "Anthroposphere",
+    "definition": "The part of the environment that is made or modified by humans."
+  },
+  {
+    "term": "Area - boundary ratio (A/B)",
+    "definition": "A theoretical indicator of compactness that compares the total area of a country under consideration with the total boundary length of the same country."
+  },
+  {
+    "term": "Atmosphere",
+    "definition": "Includes all aspects of air composition surrounding our planet."
+  },
+  {
+    "term": "Biogeography",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "term": "Biosphere",
+    "definition": "Refers to all living organisms in and on the earth’s surface."
+  },
+  {
+    "term": "Boundary - circumference ratio (B/C)",
+    "definition": "A theoretical indicator of compactness, where a value of 1 indicates a perfectly compact shape."
+  },
+  {
+    "term": "Circumference (for compactness calculation)",
+    "definition": "Based on the assumption of a circle having equal area with the country under consideration, and calculated by the formula 2πr."
+  },
+  {
+    "term": "Climatology",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "term": "Compact (circular) shape",
+    "definition": "A country shape that is nearly circular."
+  },
+  {
+    "term": "Cultural Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Djibouti",
+    "definition": "A neighboring country of Ethiopia, west of Djibouti."
+  },
+  {
+    "term": "Economic Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Elongated (linear) shapes",
+    "definition": "A type of country shape that is linear."
+  },
+  {
+    "term": "Eritrea",
+    "definition": "A neighboring country of Ethiopia, south of Eritrea."
+  },
+  {
+    "term": "Ethiopia",
+    "definition": "A country in northeastern (Horn) Africa, located between 3°N – 15°N latitudes and 33°E– 48°E longitudes, with a more or less compact (circular) shape and a total area of 1,106,000 square kilometers."
+  },
+  {
+    "term": "Ethiopia’s total area",
+    "definition": "1,106,000 square kilometers."
+  },
+  {
+    "term": "Geography",
+    "definition": "The scientific study of the Earth that describes and analyses spatial and temporal variations of physical, biological and human phenomena, and their interrelationships and dynamism over the surface of the Earth."
+  },
+  {
+    "term": "Geomorphology",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "term": "Historical Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Holistic discipline",
+    "definition": "A characteristic describing geography as a discipline of knowledge and research that is wide in its scope but focuses upon certain areas."
+  },
+  {
+    "term": "Horn of Africa",
+    "definition": "A horn-shaped land formation that forms the easternmost point of the African continent, projecting into the Indian Ocean south of the Arabian Peninsula."
+  },
+  {
+    "term": "Human geography",
+    "definition": "A main part/branch of geography that studies the distribution and influence of human aspects of our world, including cultures, population settlement, economic activities and political systems."
+  },
+  {
+    "term": "Hydrosphere",
+    "definition": "Includes all the bodies of water, i.e., oceans, rivers, lakes and others."
+  },
+  {
+    "term": "Index of compactness",
+    "definition": "A measure of the degree of compactness of an area, which can be determined using theoretical indicators."
+  },
+  {
+    "term": "Kenya",
+    "definition": "A neighboring country of Ethiopia, north of Kenya."
+  },
+  {
+    "term": "Landlocked country",
+    "definition": "A country that is surrounded by neighboring countries."
+  },
+  {
+    "term": "Latitude",
+    "definition": "A geographical coordinate used to express absolute location."
+  },
+  {
+    "term": "Lithosphere",
+    "definition": "The solid layer of rocks that covers the entire surface of the planet."
+  },
+  {
+    "term": "Location",
+    "definition": "A place where a particular point or object exists."
+  },
+  {
+    "term": "Longitude",
+    "definition": "A geographical coordinate used to express absolute location."
+  },
+  {
+    "term": "Mediterranean Sea",
+    "definition": "A sea to the south of Ethiopia."
+  },
+  {
+    "term": "Moyalle (Borena)",
+    "definition": "An extreme point of Ethiopia in the south."
+  },
+  {
+    "term": "Nile Basin",
+    "definition": "A region where Ethiopia is found."
+  },
+  {
+    "term": "Northern tip of Tigray",
+    "definition": "An extreme point of Ethiopia in the north."
+  },
+  {
+    "term": "Oceanography",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "term": "Pi (π)",
+    "definition": "A constant with a value of 3.14 used in circumference and area calculations."
+  },
+  {
+    "term": "Physical geography",
+    "definition": "A main part/branch of geography that studies the distribution of the natural features of the world, such as climate, landforms, soil, vegetation, surface drainage systems, water resources and animals."
+  },
+  {
+    "term": "Political Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Population Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Radius (r)",
+    "definition": "A value derived from the area of a circle assumed to have equal areal size as the country under consideration, used in circumference calculations."
+  },
+  {
+    "term": "Red Sea",
+    "definition": "A sea to the southwest of Ethiopia."
+  },
+  {
+    "term": "Relative location",
+    "definition": "The position of a place in relation to the location of other geographic features."
+  },
+  {
+    "term": "Scope (of Geography)",
+    "definition": "Refers to the content (how broad or narrow) of the field of study of a given discipline."
+  },
+  {
+    "term": "Smallest inscribing circle",
+    "definition": "Used in the A/A’ ratio for estimating compactness, touching the north, south, east and west boundaries of Ethiopia."
+  },
+  {
+    "term": "Soil geography",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "term": "Somalia",
+    "definition": "A neighboring country of Ethiopia, west and northwest of Somalia."
+  },
+  {
+    "term": "South Sudan",
+    "definition": "A neighboring country of Ethiopia, northeast of South Sudan."
+  },
+  {
+    "term": "Strategic location",
+    "definition": "Also called natural or global location, it describes a country’s location in reference to water bodies and landmasses."
+  },
+  {
+    "term": "Sudan",
+    "definition": "A neighboring country of Ethiopia, east and southeast of Sudan."
+  },
+  {
+    "term": "Theoretical indicators of compactness",
+    "definition": "Measures used to determine the compactness of an area, including the boundary - circumference ratio (B/C), the area - boundary ratio (A/B), and the actual area - area of the inscribing circle (A/A’)."
+  },
+  {
+    "term": "Tip of Ogaden (Ogaden)",
+    "definition": "An extreme point of Ethiopia in the east."
+  },
+  {
+    "term": "Truncated (shortened) shapes",
+    "definition": "A type of country shape."
+  },
+  {
+    "term": "Urban Geography",
+    "definition": "A specialized field of study within Human Geography."
+  },
+  {
+    "term": "Vicinal location",
+    "definition": "Shows the location of a country in relation to neighboring countries."
+  },
+  {
+    "term": "Zoogeography",
+    "definition": "A specialized field of study within Physical Geography."
+  },
+  {
+    "question": "What does the word scope mean?",
+    "answer": "Scope refers to the content (how broad or narrow) of the field of study of a given discipline, in this case geography."
+  },
+  {
+    "question": "What is the scope of geography?",
+    "answer": "The scope of Geography is very wide."
+  },
+  {
+    "question": "What are the two branches of geography?",
+    "answer": "The two main parts are: physical geography; and human geography."
+  },
+  {
+    "question": "What does physical geography study?",
+    "answer": "Physical geography studies the distribution of the natural features of the world, such as climate, landforms, soil, vegetation, surface drainage systems, water resources and animals."
+  },
+  {
+    "question": "Do you know the sub-branches of physical geography?",
+    "answer": "Zoogeography, Phytogeography, Soil geography, Oceanography, Biogeography, Climatology, Geomorphology."
+  },
+  {
+    "question": "What does human geography study?",
+    "answer": "Human geography studies the distribution and influence of human aspects of our world, including cultures, population settlement, economic activities and political systems."
+  },
+  {
+    "question": "Do you know the sub-branches of human geography?",
+    "answer": "Historical Geography, Urban Geography, Political Geography, Economic Geography, Population Geography, Cultural Geography."
+  },
+  {
+    "question": "How do we know the exact position of Ethiopia on the earth’s surface?",
+    "answer": "Absolute location is expressed as a geographical extent, in terms of latitudes and longitudes."
+  },
+  {
+    "question": "Can you describe the absolute location of Ethiopia?",
+    "answer": "Ethiopia is located between 3°N – 15°N latitudes and 33°E– 48°E longitudes."
+  },
+  {
+    "question": "How big is Ethiopia areally?",
+    "answer": "Ethiopia is the tenth largest country in Africa, with a total area of 1,106,000 square kilometers."
+  },
+  {
+    "question": "What advantages does Ethiopia’s large size offer the country?",
+    "answer": "Ethiopia’s large size lets it enjoy diverse agro-ecological zones, resulting in a wide variety of fauna and flora; possess a large amount of arable land; have a great variety of mineral resources; and be the home of diverse ethnic groups."
+  },
+  {
+    "question": "What disadvantages does Ethiopia’s large size offer the country?",
+    "answer": "Its large size forces Ethiopia to require expensive administrative expenditure; have a large army to protect its sovereignty; require great financial power to construct infrastructural facilities; and face challenges for effective administration and socio-economic integration."
+  },
+  {
+    "question": "What does the A/B ratio imply for Ethiopia?",
+    "answer": "It implies that if 1 km borderline is safeguarded by national army, 210 km2 of the hinterland will become free from the assault of an enemy."
+  }
+]
